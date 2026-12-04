@@ -16,7 +16,7 @@ umask 077
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 BACKUP_DIR="${BACKUP_DIR:-$ROOT/backup}"
 LOG_DIR="${LOG_DIR:-$ROOT/logs}"
-ALPINE_IMAGE="${ALPINE_IMAGE:-alpine:3.24}"
+ALPINE_IMAGE="${ALPINE_IMAGE:-alpine:3.25}"
 TIMESTAMP="$(date +%Y%m%d%H%M%S)"
 mkdir -p "$BACKUP_DIR" "$LOG_DIR"
 # Docker bind mounts need absolute paths, so resolve a relative BACKUP_DIR.
