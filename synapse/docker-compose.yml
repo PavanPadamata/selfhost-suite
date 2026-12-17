@@ -1,6 +1,6 @@
 services:
   synapse:
-    image: matrixdotorg/synapse:v1.166.0
+    image: matrixdotorg/synapse:v1.167.1
     restart: unless-stopped
     ports:
       - "${SYNAPSE_CLIENT_PORT}:8008"
